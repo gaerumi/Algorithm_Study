@@ -17,7 +17,7 @@ for tc in range(1,T+1):
 
     # 180도 회전 탐색
     rotate180 = []
-    for r in range(N):
+    for r in range(N-1,-1,-1):
         result2 = ''
         for c in range(N-1,-1,-1):
             result2 += str(arr[r][c])
